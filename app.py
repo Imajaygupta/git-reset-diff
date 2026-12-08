@@ -8,7 +8,8 @@ app.use(express.json());
 
 let users = [
     { id: 1, name: "Ajay", role: "Admin" },
-    { id: 2, name: "Hitesh", role: "Developer" }
+    { id: 2, name: "Hitesh", role: "Developer" },
+    { id: 3, name: "Sonali", role: "Tester" }
 ];
 
 // Home route
