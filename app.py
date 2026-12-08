@@ -43,7 +43,7 @@ app.delete("/users/:id", (req, res) => {
     const id = Number(req.params.id);
 
     users = users.filter(user => user.id !== id);
-
+ printf)
     res.json({
         message: "User deleted successfully"
     });
