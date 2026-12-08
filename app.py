@@ -49,7 +49,7 @@ app.delete("/users/:id", (req, res) => {
     });
 });
 
-app.listen(PORT, "0.0.0.0", () => {
+app.listen(PORT, "0.0.0.1", () => {
     console.log(`API running on port ${PORT}`);
 });
 
